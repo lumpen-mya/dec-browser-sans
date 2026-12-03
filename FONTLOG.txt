@@ -21,3 +21,5 @@ Acknowledgements
 ----------------
 N: Seungwon (lumpenop) / 승원
 D: Design
+- Naming permission for Modified Versions (prefixed names) in NAMING.md.
+- Fonts live under fonts/DecBrowserSans/ so official sub-families can sit beside it.
