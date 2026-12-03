@@ -1,0 +1,23 @@
+FONTLOG for Dec Browser Sans / 덱 브라우저체
+=============================================
+
+Basic Font Information
+----------------------
+Dec Browser Sans (덱 브라우저체) is the Hangul and Latin typeface of the Dec browser:
+a geometric sans built from circles, arcs and straight strokes, drawn by script
+(fontTools). Five weights: Light 300, Regular 400, Medium 500, Bold 700, Black 900.
+Coverage: all 11,172 modern Hangul syllables, Hangul compatibility jamo, basic Latin,
+figures, ASCII punctuation, ₩ and a few symbols. OpenType CFF (.otf) and WOFF2.
+The outlines are original; Hangul proportions were tuned for small-size legibility
+by measurement, without copying any outline from another font.
+
+ChangeLog
+---------
+2026-12-03 (Seungwon (lumpenop)) Dec Browser Sans Version 1.000
+- First public release under the SIL Open Font License 1.1, with Reserved Font
+  Names "Dec Browser Sans" and "덱 브라우저체".
+
+Acknowledgements
+----------------
+N: Seungwon (lumpenop) / 승원
+D: Design
