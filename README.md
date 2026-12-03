@@ -6,7 +6,7 @@
 
 ## 한국어
 
-**덱 브라우저체**는 Dec 브라우저를 위해 만든 한글·라틴 글꼴입니다. 원과 호, 곧은 획으로 짠 기하학 고딕으로, 현대 한글 11,172자 전부와 라틴 문자·숫자·기본 기호를 담았습니다. 누구나 무료로 쓸 수 있습니다.
+**덱 브라우저체**는 Dec 브라우저를 위해 만든 한글·라틴 글꼴입니다. 원과 호, 곧은 획으로 짠 기하학 고딕으로, 현대 한글 11,172자 전부와 라틴 문자·숫자·기본 기호를 담았습니다. 무료로 공개할 예정입니다.
 
 ### 굵기
 
@@ -48,19 +48,13 @@ body { font-family: "Dec Browser Sans", sans-serif; }
 
 필요한 굵기만 같은 방식으로 더하세요(300·500·900).
 
-### 라이선스
+### 라이선스 (확정 전)
 
-[SIL Open Font License 1.1](OFL.txt). Copyright 2026 승원 (lumpenop).
-
-- 개인·상업 용도 모두 무료(인쇄물, 영상, 로고, 웹사이트, 앱, 게임 등).
-- 문서·앱·PDF에 임베딩 가능.
-- 수정·재배포 가능. 단, **수정본에는 「덱 브라우저체」「Dec Browser Sans」 이름을 쓸 수 없습니다**(예약 글꼴 이름).
-- **글꼴 파일 자체만 따로 파는 것은 금지**(소프트웨어에 넣어 함께 배포하는 것은 가능).
-- 재배포할 때는 `OFL.txt`를 함께 넣어 주세요.
+Copyright 2026 승원 (lumpenop). 사용 조건은 공개 전에 확정합니다. 개인·상업 무료 사용과 임베딩은 허락하고, 수정·파생 글꼴 제작과 글꼴 파일 단독 재배포·판매는 금지하는 방향입니다.
 
 ## English
 
-**Dec Browser Sans** is the Hangul and Latin typeface made for the Dec browser — a geometric sans built from circles, arcs and straight strokes. It covers all 11,172 modern Hangul syllables, the compatibility jamo, Latin, figures and basic punctuation. Free for everyone.
+**Dec Browser Sans** is the Hangul and Latin typeface made for the Dec browser — a geometric sans built from circles, arcs and straight strokes. It covers all 11,172 modern Hangul syllables, the compatibility jamo, Latin, figures and basic punctuation. To be released free of charge.
 
 ### Weights
 
@@ -83,11 +77,6 @@ Light 300 · Regular 400 · Medium 500 · Bold 700 · Black 900 — `fonts/otf/`
 body { font-family: "Dec Browser Sans", sans-serif; }
 ```
 
-### License
+### License (not final)
 
-[SIL Open Font License 1.1](OFL.txt). Copyright 2026 Seungwon (lumpenop), with Reserved Font Names "Dec Browser Sans" and "덱 브라우저체".
-
-- Free for personal and commercial use; embedding in documents, apps and PDFs is allowed.
-- You may modify and redistribute it, but modified versions may not use the Reserved Font Names.
-- The fonts may not be sold by themselves.
-- Include `OFL.txt` when you redistribute.
+Copyright 2026 Seungwon (lumpenop). The terms will be fixed before release: free personal and commercial use and embedding, no modification or derivative fonts, no stand-alone redistribution or sale.
